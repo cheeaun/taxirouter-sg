@@ -6,7 +6,6 @@ const STATIONARY_LAYER_ID = 'taxi-3d-stationary';
 const TAXI_LAYER_ID = 'taxis';
 const MIN_ZOOM = 12;
 const MIN_PITCH = 10;
-const MAX_TAXIS = 3000;
 const MAX_ROAD_DISTANCE = 50;
 const CELL_SIZE = 100;
 
@@ -177,7 +176,6 @@ function update() {
       key: c[0] + ',' + c[1],
       inView: bounds.contains(c),
     });
-    if (candidates.length >= MAX_TAXIS) break;
   }
 
   const tier = zoomTier(map.getZoom());
